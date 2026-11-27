@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#062D52">
+  <meta name="description" content="Pusat akses tautan pelaporan, monitoring, dan kebutuhan operasional Area Service Operation - Area Jambi.">
+  <title>Form Portal | Area Service Operation - Area Jambi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="top-line"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="Form Portal Area Jambi">
+        <span class="brand-symbol" aria-hidden="true">ASO</span>
+        <span class="brand-text">
+          <strong>FORM PORTAL</strong>
+          <small>AREA SERVICE OPERATION · JAMBI</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <span class="header-status"><i></i> PORTAL AKSES INTERNAL</span>
+        <span class="brand-divider"></span>
+        <img src="assets/mandiri-logo.png" alt="Bank Mandiri" class="mandiri-logo">
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-pattern" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <div class="eyebrow"><span></span> AREA SERVICE OPERATION — AREA JAMBI</div>
+          <h1>Seluruh kebutuhan,<br><em>satu pintu akses.</em></h1>
+          <p>
+            Pusat akses tautan pelaporan, monitoring, dan kebutuhan operasional
+            Area Service Operation – Area Jambi. Temukan tautan yang dibutuhkan
+            dengan cepat melalui satu portal terintegrasi.
+          </p>
+          <a class="hero-cta" href="#daftar-link">Jelajahi tautan <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="visual-ring ring-a"></div>
+          <div class="visual-ring ring-b"></div>
+          <div class="visual-card">
+            <div class="visual-card-head"><span></span><span></span><span></span><b>FORM PORTAL</b></div>
+            <div class="visual-check">✓</div>
+            <div class="visual-bar bar-long"></div>
+            <div class="visual-bar"></div>
+            <div class="visual-bar bar-short"></div>
+            <div class="visual-action"></div>
+          </div>
+          <div class="visual-label label-one"><span class="label-dot"></span> AKSES CEPAT</div>
+          <div class="visual-label label-two">11 TAUTAN TERSEDIA</div>
+        </div>
+      </div>
+      <div class="hero-bottom-line"></div>
+    </section>
+
+    <section class="content-section" id="daftar-link">
+      <div class="container">
+        <div class="section-topline">
+          <div>
+            <div class="section-kicker">QUICK ACCESS</div>
+            <h2>Daftar tautan</h2>
+            <p class="section-description">Pilih layanan yang ingin dibuka, atau gunakan pencarian untuk menemukannya.</p>
+          </div>
+          <div class="total-box">
+            <strong id="link-count">00</strong>
+            <span>TAUTAN AKTIF</span>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <label class="search-box">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+            <input id="link-search" type="search" placeholder="Cari tautan, formulir, atau kebutuhan..." aria-label="Cari tautan">
+            <kbd>⌕</kbd>
+          </label>
+          <div class="toolbar-note"><span class="toolbar-dot"></span> Pilih tautan untuk membuka halaman</div>
+        </div>
+
+        <div class="link-grid" id="link-grid" aria-live="polite"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span class="empty-icon">⌕</span>
+          <strong>Tautan tidak ditemukan</strong>
+          <p>Coba gunakan kata kunci lain.</p>
+        </div>
+
+        <div class="info-note">
+          <span class="info-symbol">i</span>
+          <p><strong>Informasi portal</strong><br>Gunakan tautan sesuai kebutuhan pelaporan dan operasional. Apabila terdapat tautan yang tidak dapat diakses atau perlu diperbarui, silakan hubungi pengelola portal.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-mark">ASO</span>
+        <span><strong>AREA SERVICE OPERATION</strong><small>AREA JAMBI</small></span>
+      </div>
+      <div class="footer-caption">FORM PORTAL <span>·</span> PUSAT AKSES FORMULIR DIGITAL</div>
+      <div class="copyright">© <span id="year"></span> Area Service Operation – Area Jambi</div>
+    </div>
+  </footer>
+
+  <script src="forms.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
